@@ -35,6 +35,8 @@ img.photo{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)
 figure{margin:12px 0}
 figcaption{color:var(--muted);font-size:14px;margin-top:6px}
 ol.steps li{margin:10px 0}
+table.stock{border-collapse:collapse;width:100%;font-size:14px}
+.stock th,.stock td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .grid{display:grid;grid-template-columns:1fr;gap:12px}
 @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
 .prod{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;align-items:flex-start;box-shadow:var(--shadow)}
@@ -56,8 +58,8 @@ nav a{text-decoration:none}
 <header>
 <h1>Balcony Antenna Install</h1>
 <p class="sub">1byone outdoor antenna on the balcony, feeding the Tablo inside — bottom-up pillar mount, everything inside the unit's footprint.</p>
-<p class="small" style="margin-top:2px">Published: 3:03 PM PST, December 27, 2026 (America/Los_Angeles)</p>
-<span class="chip">360° omni — no aiming</span><span class="chip">Disc upright</span><span class="chip">Nothing outside the HOA line</span><span class="chip">No drilling before HOA approval</span><span class="chip">One output: the Tablo</span>
+<p class="small" style="margin-top:2px">Published: 3:15 PM PST, December 27, 2026 (America/Los_Angeles)</p>
+<span class="chip">360° omni — no aiming</span><span class="chip">Disc upright</span><span class="chip">Nothing outside the HOA line</span><span class="chip">One output: the Tablo</span>
 </header>
 
 <nav style="display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px">
@@ -68,9 +70,9 @@ nav a{text-decoration:none}
 <p>Get the antenna mounted on the balcony and feeding the Tablo, which sits inside on the other side of the balcony wall.</p>
 <ul>
 <li><strong class="k">HOA line:</strong> nothing may protrude outside the unit — not over the left rail, not out the front arch plane, not above the roofline — or it needs HOA approval. This plan stays fully inside.</li>
-<li><strong class="k">Drilling is a separate question:</strong> staying inside the line covers where the antenna sits, not holes in the stucco. The exterior wall and pillars are generally common area, so get written HOA approval before any mount, clamp or through-wall hole. The FCC antenna rule protects an antenna wholly inside the balcony, but generally not drilling through an exterior wall.</li>
+<li><strong class="k">Assumption:</strong> the HOA is fine with the mount and its holes.</li>
 <li><strong class="k">Upright only:</strong> the disc sits horizontal, stem and coax connector underneath. Height and a clear surround are what matter.</li>
-<li><strong class="k">Chosen plan:</strong> a mast stands on the balcony floor in the far-left corner, held to the corner pillar by two wall mounts, <strong>once the HOA approves the drilling</strong>. Until then, use the temporary setup in step 1. Coax runs down the mast, along the balcony edges at floor level, through the stucco above the floor-to-wall joint, and into a coax wall plate on the inside drywall.</li>
+<li><strong class="k">Chosen plan:</strong> a mast stands on the balcony floor in the far-left corner, held to the corner pillar by two wall mounts. Coax runs down the mast, along the balcony edges at floor level, through the stucco above the floor-to-wall joint, and into a coax wall plate on the inside drywall.</li>
 <li><strong class="k">Placement:</strong> about 5 ft above the balcony floor, which is above the green beam. A handy landmark: about level with the bottom of the hanging planter. Height and a clear surround matter most. Keep the disc away from the green metal beam and at least 12 in. clear of stucco above it.</li>
 </ul>
 </div>
@@ -90,20 +92,24 @@ nav a{text-decoration:none}
 <h2 id="plan">The plan, drawn on the photo</h2>
 <figure>
 <img class="photo" src="images/plan-markup-v4.jpg" alt="Balcony with the chosen mount marked up">
-<figcaption>Mast in the far-left corner, both mounts on the corner pillar, one above the other. Nothing is drilled into the green beam or the half-wall. The antenna bracket's arm points into the balcony so the disc clears the pillar. The disc sits level at about 5 ft above the floor, above the beam, a few inches inside the arch plane, whole disc inside the yellow HOA line. Nothing crosses the HOA line. Coax (blue, white dots are clamps) along the wall bases, then into the wall several inches above the floor.</figcaption>
+<figcaption>Mast in the far-left corner, both mounts on the corner pillar, one above the other. Nothing is drilled into the green beam or the half-wall. The mounts hold the mast about 4 in. off the stucco, and the antenna bracket's arm points into the balcony so the disc clears the pillar. The disc sits level at about 5 ft above the floor, above the beam, a few inches inside the arch plane, whole disc inside the yellow HOA line. Nothing crosses the HOA line. Coax (blue, white dots are clamps) along the wall bases, then into the wall several inches above the floor.</figcaption>
 </figure>
 
 <h2 id="steps">Install steps</h2>
 <div class="card">
 <ol class="steps">
 <li><strong>Test before you buy or drill.</strong> Stand the antenna temporarily in the corner at about 5 ft, run the coax loose through the slider, and channel-scan in the Tablo settings. This antenna is already amplified, so on a 4th-gen Tablo turn off the in-line amplifier in Settings (it is on by default), then rescan. Buy the mounting parts only once the corner proves itself.</li>
-<li><strong>Get written HOA approval.</strong> Send an architectural request with this plan, listing every hole: mounts, coax clamps and the wall entry. If you would rather not drill, strap the mast to the pillar with padded straps and bring the coax in at the slider with a flat coax jumper.</li>
+<li><strong>Measure two things before you order.</strong>
+<ul>
+<li><strong class="k">Antenna U-bolt:</strong> check that it opens wide enough for the 1.51 in. mast. No published size turned up.</li>
+<li><strong class="k">Pillar:</strong> measure the bare stucco width at both mount heights, 12–18 in. up and just above the green rail. This style of mount has a foot on each side of the mast. The original one was 8.75 in. across and the replacement has the same W shape. In the photo the pillar looks narrower than that, and the low left wall covers most of it near the floor. If the feet won't land on the pillar, use the <a href="#nodrill">no-drill version</a>.</li>
+</ul></li>
 <li><strong>Cut the mast.</strong> Have Home Depot cut the EMT to ~5 ft, so the disc lands about 5 ft above the floor. Cap the top so rain stays out.</li>
 <li><strong>Paint to match (do this before mounting).</strong> Prime the EMT and mounts with galvanized-metal / self-etching primer, then exterior acrylic latex color-matched to the stucco. The antenna disc takes regular non-metallic exterior paint — never metallic (metal flake hurts reception) — and keep paint off the connector. Way easier on a drop cloth than on a ladder.</li>
 <li><strong>Find the pillar's substrate — no stud finder needed.</strong> Skip the stud finder: stucco is ~7/8 in. thick over wire lath mesh, and the metal lath confuses electronic finders. You don't need one — the corner pillar is a structural post wrapped in stucco, so aim for the centre of the pillar face and the fasteners hit the post, or it's masonry and the Tapcons take over. The pillar's makeup is an assumption until the pilot hole shows it. Don't measure 16 in. from the corners either (that's for framed walls, and corners have doubled studs); the coax clamps use plastic anchors by design. One small pilot hole where the lower mount goes tells you which: wood shavings = wood post under the stucco (lag screws); grey dust = masonry (Tapcons). Tape the stucco first to reduce chipping. The only stud that matters is at the through-wall hole — find that one from inside, where a finder works on drywall, and transfer the measurement out.</li>
-<li><strong>Mount the lower wall mount.</strong> Position it on the pillar face about 12–18 in. above the floor, centered on the post. <strong>Measure the bare stucco there before you buy the mounts:</strong> in the photo, the low left wall covers most of the pillar face near the floor, so the mount's base plate may not fit this low. If it doesn't, rework the mount positions first. Hold it up, level it, pencil the holes, and put painter's tape on the stucco at each mark (less chipping). Drill pilots matched to your fastener path from step 5: lag screws into the wood post get a 3/16 in. pilot; 1/4 in. Tapcons into masonry get the 3/16 in. carbide bit, drilled the anchor length plus 1/4 in. deep. Silicone in each hole, then drive the fasteners snug plus a quarter turn — do not over-torque, stucco crushes.</li>
-<li><strong>Mount the upper mount, then set the mast.</strong> Upper mount goes on the same pillar face, directly above the lower one and at least 2 ft higher. Don't use the half-wall for either mount: it is a separate piece set apart from the pillar, so the two would not line up. Nothing goes into the green beam. The floor carries the mast's weight; the mounts keep it upright. Same process — but before its final tightening, lay the mast in both mounts' saddles as a straightedge so the two line up, then finish driving the fasteners. Slide the mast down through both U-bolts until the floor end sits on its rubber cap/foot. Plumb the mast with a level on two faces, then tighten the U-bolt nuts evenly, alternating sides, and re-check plumb. Antenna on top with its own bracket — disc level, connector underneath.</li>
-<li><strong>Run the coax.</strong> Outside the mast, zip-tied — not through it (the antenna clamps onto the mast top, an inside run would need a drilled exit hole, and you'd lose the drip loop and easy re-runs). Drip loop below the antenna connector, zip-tie down the mast, then along the floor/wall edges with screw-in clamps every 18–24 in., one at each corner — pre-drill 5/32 in. and use plastic anchors in the stucco.</li>
+<li><strong>Mount the lower wall mount.</strong> Position it on the pillar face about 12–18 in. above the floor, centered on the post. Both feet must land on the pillar (measured in step 2). Hold it up, level it, pencil the holes, and put painter's tape on the stucco at each mark (less chipping). Drill pilots matched to your fastener path from step 5: lag screws into the wood post get a 3/16 in. pilot; 1/4 in. Tapcons into masonry get the 3/16 in. carbide bit, drilled the anchor length plus 1/4 in. deep. Silicone in each hole, then drive the fasteners snug plus a quarter turn — do not over-torque, stucco crushes.</li>
+<li><strong>Mount the upper mount, then set the mast.</strong> Upper mount goes on the same pillar face, directly above the lower one and at least 2 ft higher. Don't use the half-wall for either mount: it is a separate piece set apart from the pillar, so the two would not line up. Nothing goes into the green beam. The floor carries the mast's weight; the mounts keep it upright. Same process — but before its final tightening, lay the mast in both mounts' saddles as a straightedge so the two line up, then finish driving the fasteners. Slide the mast down through both clamps until the floor end sits on its rubber cap/foot. Plumb the mast with a level on two faces, then tighten the clamp nuts evenly, alternating sides, and re-check plumb. Antenna on top with its own bracket — disc level, connector underneath, bracket arm pointing away from the pillar. The mounts hold the mast about 4 in. off the stucco and the disc reaches about 6 in. from its centre, so it only clears that way.</li>
+<li><strong>Run the coax.</strong> Outside the mast, zip-tied — not through it (the antenna clamps onto the mast top, an inside run would need a drilled exit hole, and you'd lose the drip loop and easy re-runs). Drip loop below the antenna connector, zip-tie down the mast, then along the floor/wall edges with screw-in clamps every 18–24 in., one at each corner — use plastic anchors in the stucco, pre-drilled to the size on the anchor pack.</li>
 <li><strong>The exact route.</strong> The cable hugs the walls the whole way, never across open floor: (1) down the mast to the floor in the far-left corner, slack coiled at the mast base; (2) east along the base of the far stucco half-wall, clamped just above floor level, corner to corner; (3) turn the corner and back along the base of the right-hand sliding-door wall, toward the door; (4) through the stucco of that right-hand wall, several inches above the floor — into the wall, not the door frame — as close to the sliding door as the inside layout allows; the Tablo is right inside that wall. Total run ≈ far-wall width + side-wall depth, well inside the 39 ft cable in the box.</li>
 <li><strong>Through the wall, above the floor joint.</strong> Keep the hole several inches above the balcony floor. The waterproofing usually turns up the wall there, and a hole through it can leak into the wall. First confirm inside: no outlet, plumbing or wiring at that spot, and the plate position lines up. Drill 1/2 in. from outside in, angled slightly down toward the outside so water runs out. Feed the cable through.</li>
 <li><strong>Inside plate.</strong> Cut the single-gang opening at the hole, fit the old-work bracket, plug the outside cable into the back of the coax plate, screw the plate to the bracket.</li>
@@ -112,54 +118,78 @@ nav a{text-decoration:none}
 </ol>
 </div>
 
-<h2 id="shopping">Shopping list — Home Depot</h2>
-<p class="small"><strong>Hold off buying</strong> until the channel test passes and the HOA approves the drilling.</p>
-<p class="small">Prices are Home Depot online prices found Nov 28, 2026 — check the app or shelf. Product names open the Home Depot page.</p>
+<h2 id="shopping">Shopping list</h2>
+<p class="small"><strong>Buy nothing until step 1 passes and step 2 fits.</strong> The channel test only needs what is already in the antenna box.</p>
+<p class="small">Prices and stock are from Dec 27, 2026, before tax. Both change, so check the app before you drive. Product names open the store page.</p>
 
 <h3>Mast + mounts</h3>
 <div class="grid">
-<div class="prod"><img src="images/products/emt.jpg" alt="EMT conduit"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/1-1-4-in-x-10-ft-Electric-Metallic-Tube-EMT-Conduit-8511-106HD/330385399">1-1/4 in. x 10 ft. EMT Conduit</a></span><div class="meta">The mast. Store SKU 580023; actual OD 1.51 in. Have HD cut to ~5 ft.</div></div></div>
-<div class="prod"><img src="images/products/mount.jpg" alt="Channel Master wall mount"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/3-in-Universal-Heavy-Duty-Wall-Mount-2-Pack-CM-9025/203763056">Channel Master 3 in. Heavy-Duty Wall Mount (2-Pack)</a></span><div class="meta">Model CM 9025. Clamps the mast to the pillar; use both, at least 2 ft apart, both on the pillar. Takes masts up to 2.5 in., lag bolts + U-bolt included.</div></div></div>
+<div class="prod"><img src="images/products/emt.jpg" alt="EMT conduit"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/1-1-4-in-x-10-ft-Electric-Metallic-Tube-EMT-Conduit-8511-106HD/330385399">1-1/4 in. x 10 ft. EMT Conduit</a></span><div class="meta">The mast. $43.45. Store SKU 580023; actual OD 1.51 in. Have HD cut to ~5 ft.</div></div></div>
+<div class="prod"><div><span class="qty">×1 pair</span><span class="name"><a href="https://www.solidsignal.com/winegard-w-type-antenna-wall-mount-4-inch-standoff-wm-2040">Winegard WM-2040 Wall Mount, 4 in. standoff</a></span><div class="meta">$13.99 a pair plus shipping, from Solid Signal. Clamps the mast to the pillar; use both, at least 2 ft apart. Takes 1.25–1.66 in. masts; clamps and four lag screws included. Replaces the Channel Master CM 9025, which is discontinued.</div></div></div>
 </div>
-<p class="small">Plus: 1-1/4 in. EMT cap for the mast top + a rubber foot for the floor end (aisle items).</p>
+<p class="small">Plus: Everbilt 1-1/2 in. leg caps, 2-pack (49225), $6.53: one caps the mast top, one is the foot.</p>
 
-<h3>Stucco fasteners — buy both paths, return the unopened loser</h3>
+<h3>Stucco fasteners</h3>
 <div class="grid">
-<div class="prod"><img src="images/products/tapcon.jpg" alt="Tapcon anchors"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/Tapcon-1-4-in-x-2-3-4-in-Hex-Washer-Head-Concrete-Anchors-25-Piece-24230/100114651">Tapcon 1/4 in. x 2-3/4 in. Concrete Anchors (25-Pack)</a></span><div class="meta">Model 24230, ~$18.97. If the pillar is solid masonry.</div></div></div>
+<div class="prod"><img src="images/products/tapcon.jpg" alt="Tapcon anchors"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/Tapcon-1-4-in-x-2-3-4-in-Hex-Washer-Head-Concrete-Anchors-8-Piece-24130/100148735">Tapcon 1/4 in. x 2-3/4 in. Concrete Anchors (8-Pack)</a></span><div class="meta">Model 24130, $7.97. Only if the pillar is masonry; you need about 4. (Photo shows the 25-pack.)</div></div></div>
 </div>
-<p class="small">If it's a wood post instead: 1/4 in. x 3 in. lag screws straight into the wood, with no lead shields, which are for masonry (the mount kit's lag bolts may already cover it). For the coax clamps: #8–#10 plastic ribbed anchors + #8 x 1 in. stainless screws, 1 pack.</p>
+<p class="small">If it's a wood post instead: use the four lag screws that come with the mounts, straight into the wood, with no lead shields. For the coax clamps: Everbilt #8–10 anchors + screws, 10-pack (803812), $3.64. The page doesn't say the screws are stainless.</p>
 
 <h3>Drilling</h3>
 <div class="grid">
-<div class="prod"><img src="images/products/bits.jpg" alt="DIABLO masonry bit set"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/DIABLO-5-pc-SPEEDemon-Red-Granite-Carbide-Tipped-Hammer-Drill-Bit-Set-DMARG1220-S5/312970822">DIABLO SPEEDemon Carbide Hammer Drill Bit Set (5 pc)</a></span><div class="meta">Model DMARG1220-S5, ~$25.97. 5/32–3/8 in., 6 in. long — all the pilot holes.</div></div></div>
+<div class="prod"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/Tapcon-3-16-in-x-4-1-2-in-Steel-Carbide-Tip-Masonry-Drill-Bit-11248/100156946">Tapcon 3/16 in. x 4-1/2 in. Masonry Bit</a></span><div class="meta">Model 11248, $6.97. The mount pilot holes.</div></div></div>
+<div class="prod"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/Milwaukee-1-2-in-x-10-in-x-12-in-Carbide-Hammer-Drill-Bit-48-20-9031/313176662">Milwaukee 1/2 in. x 12 in. Carbide Hammer Bit</a></span><div class="meta">Model 48-20-9031, $19.97. The through-wall hole; 1/2 in. lets the cable's pre-made connector pass.</div></div></div>
 </div>
-<p class="small">Plus: one 1/2 in. x 12 in. carbide hammer bit for the through-wall hole (1/2 in. lets the cable's pre-made connector pass), drywall jab saw if you don't own one, painter's tape + pencil.</p>
+<p class="small">Plus: a bit in the size printed on the clamp-anchor pack, a drywall jab saw if you don't own one, painter's tape + pencil.</p>
 
 <h3>Through the stucco → inside plate</h3>
 <div class="grid">
-<div class="prod"><img src="images/products/silicone.jpg" alt="GE silicone sealant"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/GE-Advanced-Silicone-2-Caulk-10-1-oz-Window-and-Door-Sealant-Clear-2811092/317743902">GE Advanced Silicone 2 Window &amp; Door, Clear, 10.1 oz</a></span><div class="meta">Model 2811092, ~$10.98. Seals the entry + every exterior screw hole.</div></div></div>
-<div class="prod"><img src="images/products/bracket.jpg" alt="Carlon old work bracket"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/Carlon-1-Gang-Non-Metallic-Low-Voltage-Old-Work-Bracket-SC100RR-SC100RR/100160916">Carlon 1-Gang Low-Voltage Old Work Bracket</a></span><div class="meta">Model SC100RR, $2.76. Inside the drywall; the plate screws to this.</div></div></div>
-<div class="prod"><img src="images/products/plate.jpg" alt="Coax wall plate"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/Commercial-Electric-1-Gang-Coaxial-Midsize-Midway-Nylon-Wall-Plate-White-DPNSMW-1C-1/330384738">Commercial Electric 1-Gang Coax Wall Plate, White</a></span><div class="meta">Model DPNSMW-1C-1, ~$3.48. Female-to-female F-connector: outside cable in back, jumper in front.</div></div></div>
-<div class="prod"><img src="images/products/rg6.jpg" alt="Zenith RG6 cable"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/Zenith-6-ft-RG6-Coaxial-Cable-White-VG100606W/310551811">Zenith 6 ft. RG6 Coaxial Cable, White</a></span><div class="meta">Model VG100606W, ~$7.35. Jumper: plate → amplifier inserter → Tablo.</div></div></div>
-<div class="prod"><img src="images/products/bushing.jpg" alt="Feed-through bushing"><div><span class="qty">opt</span><span class="name"><a href="https://www.homedepot.com/p/Commercial-Electric-Coaxial-Cable-Feed-Through-Bushing-White-2-Pack-DAPCBW-FT-2/328352509">Coax Feed-Through Bushing, White (2-Pack)</a></span><div class="meta">Model DAPCBW-FT-2, ~$2.98. Only for bare unterminated RG6 — a finished connector won't fit its 3/8 in. hole, which is why the main plan uses 1/2 in. + silicone.</div></div></div>
+<div class="prod"><img src="images/products/silicone.jpg" alt="GE silicone sealant"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/GE-Advanced-Silicone-2-Caulk-10-1-oz-Window-and-Door-Sealant-Clear-2811092/317743902">GE Advanced Silicone 2 Window &amp; Door, Clear, 10.1 oz</a></span><div class="meta">Model 2811092, $10.98. Seals the entry + every exterior screw hole. Paint won't stick to it.</div></div></div>
+<div class="prod"><img src="images/products/bracket.jpg" alt="Carlon old work bracket"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/Carlon-1-Gang-Non-Metallic-Low-Voltage-Old-Work-Bracket-SC100RR-SC100RR/100160916">Carlon 1-Gang Low-Voltage Old Work Bracket</a></span><div class="meta">Model SC100RR, $2.98. Inside the drywall; the plate screws to this.</div></div></div>
+<div class="prod"><img src="images/products/plate.jpg" alt="Coax wall plate"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/Commercial-Electric-1-Gang-Coaxial-Midsize-Midway-Nylon-Wall-Plate-White-DPNSMW-1C-1/330384738">Commercial Electric 1-Gang Coax Wall Plate, White</a></span><div class="meta">Model DPNSMW-1C-1, $3.48. Female-to-female F-connector: outside cable in back, jumper in front.</div></div></div>
+<div class="prod"><img src="images/products/rg6.jpg" alt="Zenith RG6 cable"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/Zenith-6-ft-RG6-Coaxial-Cable-White-VG100606W/310551811">Zenith 6 ft. RG6 Coaxial Cable, White</a></span><div class="meta">Model VG100606W, $7.25. Order online. Jumper: plate → amplifier inserter → Tablo.</div></div></div>
 </div>
-<p class="small">Plus: 3/8 in. backer rod or copper mesh to pack the entry hole before silicone (aisle item).</p>
+<p class="small">Plus: M-D backer rod, 3/8 in. x 20 ft (71464), $3.93, to pack the entry hole before silicone.</p>
 
 <h3>Paint — blend it into the stucco</h3>
-<p class="small">☐ Galvanized-metal / self-etching primer, 1 qt or spray can — required under paint on the EMT, or the paint peels. ☐ Exterior acrylic latex, 1 qt, color-matched to the stucco (Home Depot can match from a stucco chip or close-up photo) — mast, mounts, disc, and a light coat over the coax run and clamps once they're in place. Non-metallic only on the antenna.</p>
+<p class="small">☐ Rust-Oleum self-etching primer spray (249322), $10.98, goes under the paint on the EMT. Its page doesn't mention galvanized steel, so read the can. ☐ Exterior acrylic latex, 1 qt, color-matched to the stucco (Home Depot can match from a stucco chip or close-up photo) — mast, mounts, disc, and a light coat over the coax run and clamps once they're in place. Non-metallic only on the antenna.</p>
 
 <h3>Coax clamps for the outside edges</h3>
 <div class="grid">
-<div class="prod"><img src="images/products/clamps.jpg" alt="Gardner Bender coax clamps"><div><span class="qty">×2</span><span class="name"><a href="https://www.homedepot.com/p/Gardner-Bender-1-4-in-Coaxial-Cable-Clamp-RG-6-20-Pack-PEC-31525WA/205588202">Gardner Bender 1/4 in. RG-6 Cable Clamps (20-Pack)</a></span><div class="meta">Model PEC-31525WA, ~$4.18/pack. Screw-in type — the right kind for stucco. Don't buy nail-in clips; their nails aren't made for masonry.</div></div></div>
+<div class="prod"><img src="images/products/clamps.jpg" alt="Gardner Bender coax clamps"><div><span class="qty">×1</span><span class="name"><a href="https://www.homedepot.com/p/Gardner-Bender-1-4-in-Coaxial-Cable-Clamp-RG-6-20-Pack-PEC-31525WA/205588202">Gardner Bender 1/4 in. RG-6 Cable Clamps (20-Pack)</a></span><div class="meta">Model PEC-31525WA, $4.18. One pack covers about 30 ft. Screw-in type — the right kind for stucco. Don't buy nail-in clips; their nails aren't made for masonry.</div></div></div>
 </div>
-<p class="small">Plus: self-fusing silicone tape (antenna connector + entry), UV black zip ties 8 in. (mast run + drip loop), small tube of stucco patch just in case.</p>
+<p class="small">Plus: Nashua self-fusing tape, black (1743082), $9.98, for the antenna connector; HDX UV zip ties, 20-pack (FT-200STUV-20), $3.44, for the mast run + drip loop; small tube of stucco patch just in case.</p>
+
+<h3 id="stock">Which store has it</h3>
+<p class="small">Genesee Ave is Home Depot #680, the store meant by "Balboa". Sports Arena is #674. Stock counts are from about 3 PM Pacific on Dec 27, 2026.</p>
+<div style="overflow-x:auto"><table class="stock"><thead><tr><th>Item</th><th>Price</th><th>Genesee Ave</th><th>Sports Arena</th></tr></thead><tbody>
+<tr><td>EMT conduit, 1-1/4 in. x 10 ft</td><td>$43.45</td><td>14 (aisle 53, bay 006)</td><td>16</td></tr>
+<tr><td>Tapcon anchors, 8-pack</td><td>$7.97</td><td>6</td><td>5</td></tr>
+<tr><td>Tapcon 3/16 in. bit</td><td>$6.97</td><td>7</td><td>16</td></tr>
+<tr><td>Milwaukee 1/2 x 12 in. bit</td><td>$19.97</td><td>5</td><td>5</td></tr>
+<tr><td>GE Silicone 2, clear</td><td>$10.98</td><td>850 (aisle 04, bay 004)</td><td>1,265</td></tr>
+<tr><td>Low-voltage bracket</td><td>$2.98</td><td>306</td><td>186</td></tr>
+<tr><td>Coax wall plate</td><td>$3.48</td><td>33 (aisle 54, bay 008)</td><td>72</td></tr>
+<tr><td>RG6 clamps, 20-pack</td><td>$4.18</td><td>4</td><td>5</td></tr>
+<tr><td>#8–10 anchors + screws, 10-pack</td><td>$3.64</td><td>15</td><td>11</td></tr>
+<tr><td>Self-etching primer spray</td><td>$10.98</td><td>12</td><td>18</td></tr>
+<tr><td>Self-fusing tape, black</td><td>$9.98</td><td>not checked</td><td>19</td></tr>
+<tr><td>UV zip ties, 20-pack</td><td>$3.44</td><td>not checked</td><td>34</td></tr>
+<tr><td>Leg caps, 1-1/2 in., 2-pack</td><td>$6.53*</td><td>not confirmed</td><td>not confirmed</td></tr>
+<tr><td>Backer rod, 3/8 in. x 20 ft</td><td>$3.93</td><td>not checked</td><td>none, order online</td></tr>
+<tr><td>Zenith 6 ft RG6, white</td><td>$7.25</td><td>not confirmed</td><td>none, order online</td></tr>
+<tr><td>Winegard mounts, pair</td><td>$13.99 + shipping</td><td>not sold here</td><td>not sold here</td></tr>
+</tbody></table></div>
+<p class="small">Neither store carries the mounts. The white RG6 cable wasn't confirmed at Genesee Ave and isn't at Sports Arena. *Leg cap price is from Dec 23.</p>
 
 <div class="card">
 <p><strong>Already in the antenna box — don't rebuy:</strong> 39 ft RG6 coax (pre-terminated), antenna mounting bracket/U-bolt, amplifier inserter + 5V power adapter, short power-box-to-TV cable.</p>
-<p><strong>Rough total: $90–140</strong>, excluding tools already owned (hammer drill, caulk gun, jab saw).</p>
+<p><strong>Rough total: about $160</strong> ($145.73 at Home Depot + $13.99 for the mounts), plus shipping, tax, exterior paint and stucco patch. Excludes tools already owned (hammer drill, caulk gun, jab saw).</p>
 </div>
 
 <h2 id="alternatives">Alternatives considered</h2>
+<h3 id="nodrill">No-drill version</h3>
+<div class="card"><p>Stand the same mast on the floor, strap it to the pillar with padded straps, and bring the coax in at the sliding door with a flat coax jumper. No holes in the stucco or the wall, and no wall mounts, wall plate, bracket or long bit to buy. Flat jumpers lose some signal, so try one during the channel test.</p></div>
 <h3>Ceiling drop pole</h3>
 <figure>
 <img class="photo" src="images/drop-pole.jpg" alt="Ceiling drop pole alternative markup">
@@ -174,11 +204,11 @@ nav a{text-decoration:none}
 <h2 id="wind">Wind &amp; weather safety</h2>
 <div class="card">
 <ul>
-<li><strong class="k">The loads are small.</strong> The disc is ~2 lbs with under 1 sq ft of area; a 60 mph gust pushes it with roughly 6–7 lbs of force, and the covered balcony breaks up gusts before they arrive. The mast's weight stands on the floor — the mounts only resist tipping, so the pull on the upper mount's fasteners is tens of pounds.</li>
+<li><strong class="k">The loads are small.</strong> The antenna weighs about 4 lbs (3.89 lb per a copy of its manual) with under 1 sq ft of area; a 60 mph gust pushes it with roughly 6–7 lbs of force, and the covered balcony breaks up gusts before they arrive. The mast's weight stands on the floor — the mounts only resist tipping, so the pull on the upper mount's fasteners is tens of pounds.</li>
 <li><strong class="k">What actually matters: fasteners must bite real substrate.</strong> A 1/4 in. Tapcon into concrete block or a lag into the pillar's wood post holds hundreds of pounds each. The only weak case is a fastener gripping nothing but the 7/8 in. stucco skin over hollow space — which is why the pilot-hole step comes first.</li>
 <li><strong class="k">If a pilot hits hollow:</strong> stop. Either move the mount to a solid spot on the corner pillar, or use toggle bolts that clamp the wall from behind.</li>
 <li><strong class="k">Never drill the balcony floor</strong> for a base flange — the floor has a waterproofing membrane, and puncturing it is a far bigger problem than wind.</li>
-<li><strong class="k">Antenna insurance (aisle items):</strong> a stainless hose clamp on the mast just below the antenna bracket as a stop collar, so the antenna physically can't slide down; a short stainless safety cable from the antenna stem to the mast, so a loosened clamp means it dangles instead of falling; and a drop of threadlocker on the U-bolt nuts so vibration doesn't walk them loose.</li>
+<li><strong class="k">Antenna insurance (aisle items):</strong> a stainless hose clamp on the mast just below the antenna bracket as a stop collar, so the antenna physically can't slide down; a short stainless safety cable from the antenna stem to the mast, so a loosened clamp means it dangles instead of falling; and a drop of threadlocker on the clamp and U-bolt nuts so vibration doesn't walk them loose.</li>
 <li><strong class="k">Worst case reality check:</strong> even if every fastener failed, a floor-standing 5 ft pole inside a covered balcony leans against the wall — it can't blow off the balcony.</li>
 </ul>
 </div>
@@ -214,7 +244,7 @@ nav a{text-decoration:none}
 </ul>
 </div>
 
-<footer style="margin-top:40px;padding-top:14px;border-top:1px solid var(--line)" class="small">Balcony Antenna Install · Published: 3:03 PM PST, December 27, 2026 (America/Los_Angeles) · If this stamp doesn't match the latest update you were told about, you're looking at a cached copy — hard-refresh.</footer>
+<footer style="margin-top:40px;padding-top:14px;border-top:1px solid var(--line)" class="small">Balcony Antenna Install · Published: 3:15 PM PST, December 27, 2026 (America/Los_Angeles) · If this stamp doesn't match the latest update you were told about, you're looking at a cached copy — hard-refresh.</footer>
 </div>
 </body>
 </html>
